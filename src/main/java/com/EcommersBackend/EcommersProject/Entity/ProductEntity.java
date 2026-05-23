@@ -1,5 +1,6 @@
 package com.EcommersBackend.EcommersProject.Entity;
 
+
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -10,7 +11,7 @@ import lombok.Setter;
 @Getter
 @Table(name  ="product")
 public class ProductEntity {
- @Id
+   @Id
    @GeneratedValue(strategy = GenerationType.AUTO)
     private long id;
    @Column(nullable = false)
